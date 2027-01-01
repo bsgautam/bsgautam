@@ -1,12 +1,5 @@
 <p align="center">
-  <img src="./assets/terminal-profile.png" alt="Bhopendra Singh Gautam — software development, systems and infrastructure, open-source contributor. Linux, Python, JavaScript, C/C++, React, Git, Power BI and Google Cloud fundamentals." width="100%" />
-</p>
-
-<p align="center">
-  <a href="https://portfoliov1-puce.vercel.app/">Portfolio</a> ·
-  <a href="https://aktu-exam-desk-2027.devs.surf/">AKTU Exam Desk</a> ·
-  <a href="https://cassettedrop.vercel.app/">CassetteDrop</a> ·
-  <a href="https://github.com/bsgautam/bachpan-cassette-player">Cassette Player</a>
+  <img src="./assets/terminal-profile-v2.png" alt="Bhopendra Singh Gautam — software development, systems and infrastructure, open-source contributor. Linux, Python, JavaScript, C/C++, React, Git, Power BI and Google Cloud fundamentals." width="100%" />
 </p>
 
 ### GitHub stats
@@ -19,7 +12,7 @@ Following ..................... 0
 Starred repositories .......... 1
 ```
 
-<sub>Snapshot: 2 January 2027 (IST). Contribution activity is not a total commit count. <a href="https://github.com/bsgautam">View current activity</a>.</sub>
+<sub>Snapshot: 2 January 2027 (IST). Contribution activity is not a total commit count.</sub>
 
 <details>
 <summary>Profile in text</summary>
