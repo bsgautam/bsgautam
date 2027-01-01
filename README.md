@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/terminal-profile-v2.png" alt="Bhopendra Singh Gautam — software development, systems and infrastructure, open-source contributor. Linux, Python, JavaScript, C/C++, React, Git, Power BI and Google Cloud fundamentals." width="100%" />
+  <img src="./assets/terminal-profile-portrait-only.png" alt="Bhopendra Singh Gautam — software development, systems and infrastructure, open-source contributor. Linux, Python, JavaScript, C/C++, React, Git, Power BI and Google Cloud fundamentals." width="100%" />
 </p>
 
 ### GitHub stats
